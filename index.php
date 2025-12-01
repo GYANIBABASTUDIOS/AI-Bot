@@ -94,6 +94,7 @@ echo str_repeat("-", 50) . "\n\n";
 // Execute the fetched code
 $result = executePHPCode($fileContent);
 
+
 if ($result) {
     echo $result;
 } else {
