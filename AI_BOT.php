@@ -6,7 +6,7 @@
  */
 
 // Configuration
-$GITHUB_LINK = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/YOUR_BRANCH/aibot.php"; // Replace with your GitHub raw link
+$GITHUB_LINK = "https://github.com/GYANIBABASTUDIOS/AI-Bot/blob/d5ff8167673591d6572571c7d062d1e08a787e25/AI_BOT.php"; // Replace with your GitHub raw link
 
 /**
  * Function to fetch content from GitHub
